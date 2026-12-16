@@ -9,7 +9,7 @@ catalog:
   hono: 4.13.27
   wrangler: 4.38.0
   lefthook: 1.13.6
-  miniflare: 4.20250917.0
+  miniflare: 4.20260730.0
   typescript: 5.8.3
   vite: 7.1.6
   vitest: 3.2.7
