@@ -63,8 +63,8 @@ importers:
   apps/admin:
     dependencies:
       '@cloudflare/kv-asset-handler':
-        specifier: ^0.4.0
-        version: 0.4.0
+        specifier: ^0.5.0
+        version: 0.5.1
       '@conform-to/react':
         specifier: ^1.2.2
         version: 1.21.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
