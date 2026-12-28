@@ -181,8 +181,8 @@ importers:
         specifier: ^4.20240512.0
         version: 4.20260702.1
       '@hono/vite-dev-server':
-        specifier: ^0.20.0
-        version: 0.20.1(hono@4.13.27)(miniflare@5.20261216.0(@types/node@22.20.8))(wrangler@4.176.0(@types/node@22.20.8))
+        specifier: ^0.27.0
+        version: 0.27.0(hono@4.13.27)(miniflare@5.20261216.0(@types/node@22.20.8))(wrangler@4.176.0(@types/node@22.20.8))
       '@react-router/dev':
         specifier: ^7.1.0
         version: 7.18.8(@types/node@22.20.8)(jiti@2.7.0)(lightningcss@1.33.0)(react-router@7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@5.8.3)(vite@7.3.8(@types/node@22.20.8)(jiti@2.7.0)(lightningcss@1.33.0))(wrangler@4.176.0(@types/node@22.20.8))
@@ -1694,17 +1694,17 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@hono/node-server@1.19.0':
-    resolution: {integrity: sha512-1k8/8OHf5VIymJEcJyVksFpT+AQ5euY0VA5hUkCnlKpD4mr8FSbvXaHblxeTTEr90OaqWzAkQaqD80qHZQKxBA==}
-    engines: {node: '>=18.14.1'}
+  '@hono/node-server@2.2.0':
+    resolution: {integrity: sha512-eRiJ2DMgLE5RPSUmU/MApJpXf5TqK3RnGdqXldPExzX/90FdXN4o92r4TDSXowMSEJ6HSNJB6XfBiuiGsqdP4g==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
-      hono: ^4
+      hono: ^4 || ^5.0.0-0
 
-  '@hono/vite-dev-server@0.20.1':
-    resolution: {integrity: sha512-wXikV0C5tPqwH6udA68VTsmnFKWGhIeBuhuxgdGDQIbVNbv5gD0vqKLhx4nG1o4dhksaWPiiSqZV58sTKUzNxA==}
-    engines: {node: '>=18.14.1'}
+  '@hono/vite-dev-server@0.27.0':
+    resolution: {integrity: sha512-IimvTvRqAuHox70NXFEOPvQb3pLESkryJnCmS0I5s9gQt4eFtGxoQSv3xS1z/pJRnERXye26s3tewLO3U7vbUw==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
-      hono: '*'
+      hono: '>=4.7.0'
       miniflare: '*'
       wrangler: '*'
     peerDependenciesMeta:
@@ -2329,6 +2329,7 @@ packages:
   '@mdxeditor/editor@3.55.0':
     resolution: {integrity: sha512-ziJY12OQVrrdAcWAwG8njV7gPy8orEIodGdFTXpQVlIOjdV/FOIHMcETMc5XXfON3hw3uO1CcHDb3TZQQSgfqg==}
     engines: {node: '>=16'}
+    deprecated: 'Security fixes: upgrade to 5.0.5, or at least 4.6.8 on 4.x. See https://github.com/mdx-editor/editor/security/advisories'
     peerDependencies:
       react: '>= 18 || >= 19'
       react-dom: '>= 18 || >= 19'
@@ -3753,9 +3754,6 @@ packages:
   blake3-wasm@2.1.5:
     resolution: {integrity: sha512-F1+K8EbfOZE49dtoPtmxUQrpXaBIl3ICvasLh+nJta0xkz+9kF/7uet9fLnwKqhDrmj6g+6K3Tw9yQPUg2ka5g==}
 
-  brace-expansion@2.0.2:
-    resolution: {integrity: sha512-Jt0vHyM+jmUBqojB7E1NIYadt0vI0Qxjxd2TErW94wDz+E2LAm5vKMXXwg6ZZBTHPuUlDgQHKXvjGBdfcF1ZDQ==}
-
   brace-expansion@2.1.8:
     resolution: {integrity: sha512-BnlDzDYQoplTsZSvPi86CNzmbcb07X8ufR8fk1zivaiEJlXJkiq1MQyDCVmlWcsWbj6aWXqHnrwwevbrm/Saig==}
 
@@ -4820,10 +4818,6 @@ packages:
     peerDependenciesMeta:
       kerberos:
         optional: true
-
-  minimatch@9.0.5:
-    resolution: {integrity: sha512-G6T0ZX48xgozx7587koeX9Ys2NYy6Gmv//P89sEte9V9whIapMNF4idKxnW2QtCcLiTWlb/wfCabAtAFWhhBow==}
-    engines: {node: '>=16 || 14 >=14.17'}
 
   minimatch@9.0.9:
     resolution: {integrity: sha512-OBwBN9AL4dqmETlpS2zasx+vTeWclWzkblfZk7KTA5j3jeOONz/tRCnZomUyvNg83wL5Zv9Ss6HMJXAgL8R2Yg==}
@@ -6872,15 +6866,15 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@hono/node-server@1.19.0(hono@4.13.27)':
+  '@hono/node-server@2.2.0(hono@4.13.27)':
     dependencies:
       hono: 4.13.27
 
-  '@hono/vite-dev-server@0.20.1(hono@4.13.27)(miniflare@5.20261216.0(@types/node@22.20.8))(wrangler@4.176.0(@types/node@22.20.8))':
+  '@hono/vite-dev-server@0.27.0(hono@4.13.27)(miniflare@5.20261216.0(@types/node@22.20.8))(wrangler@4.176.0(@types/node@22.20.8))':
     dependencies:
-      '@hono/node-server': 1.19.0(hono@4.13.27)
+      '@hono/node-server': 2.2.0(hono@4.13.27)
       hono: 4.13.27
-      minimatch: 9.0.5
+      minimatch: 9.0.9
     optionalDependencies:
       miniflare: 5.20261216.0(@types/node@22.20.8)
       wrangler: 4.176.0(@types/node@22.20.8)(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.8)(jiti@2.7.0)(lightningcss@1.33.0))
@@ -8893,10 +8887,6 @@ snapshots:
 
   blake3-wasm@2.1.5: {}
 
-  brace-expansion@2.0.2:
-    dependencies:
-      balanced-match: 1.0.2
-
   brace-expansion@2.1.8:
     dependencies:
       balanced-match: 1.0.2
@@ -10187,10 +10177,6 @@ snapshots:
       - '@types/node'
       - bufferutil
       - utf-8-validate
-
-  minimatch@9.0.5:
-    dependencies:
-      brace-expansion: 2.0.2
 
   minimatch@9.0.9:
     dependencies:
